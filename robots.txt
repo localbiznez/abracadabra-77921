@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://localbiznez.github.io/abracadabra-77921/sitemap.xml
+Sitemap: https://abracadabra-77921.pages.dev/sitemap.xml
